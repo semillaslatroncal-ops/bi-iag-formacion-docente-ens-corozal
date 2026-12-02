@@ -1,0 +1,11 @@
+modelo,MAE,RMSE,serie
+Perceptrón multicapa,15.73,17.8,ajustada
+Bosque aleatorio,15.79,18.44,ajustada
+Ingenuo (último valor),16.58,19.17,ajustada
+Regresión lineal (rezagos + t),18.04,19.57,ajustada
+GLM de conteos,18.99,22.86,ajustada
+Bosque aleatorio,16.35,18.74,cruda
+Ingenuo (último valor),16.75,19.31,cruda
+Perceptrón multicapa,17.39,19.3,cruda
+Regresión lineal (rezagos + t),18.16,19.99,cruda
+GLM de conteos,20.92,25.2,cruda
