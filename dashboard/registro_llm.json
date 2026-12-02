@@ -1,0 +1,171 @@
+{
+ "modelo": "google/gemini-3.5-flash-lite",
+ "iteracion": 2,
+ "fecha": "2026-12-02T16:58:17-05:00",
+ "prompt": "Eres analista de inteligencia de negocios. Redacta en español, en registro académico y en tercera persona impersonal, la interpretación estratégica de un dashboard para la dirección de la Escuela Normal Superior de Corozal, que forma maestros para educación inicial y primaria y debe decidir cómo implementar un seminario de inteligencia artificial de 40 horas.\n\nREGLAS OBLIGATORIAS:\n1. Usa ÚNICAMENTE las cifras del JSON. No calcules, redondees de otra forma ni inventes cifras.\n2. No atribuyas causas que el JSON no contenga. Si un resultado tiene limitaciones, dilo.\n3. Si \"usado_en_decision\" del sentimiento es false, explica que el sentimiento NO es confiable y no lo uses para recomendar.\n4. Estructura: cinco párrafos breves titulados en negrita: Crecimiento del campo; Estructura temática; Tono de la literatura; Proyección y decisión; Recomendaciones para el seminario.\n5. Máximo 400 palabras. Sin viñetas. Escribe los decimales con coma.\n6. En \"Estructura temática\" nombra el tema del cuadrante \"Motor\" e interpreta \"temas_en_inicial_primaria_razon\": cada valor es el porcentaje de documentos de inicial o primaria que tratan el tema dividido entre el porcentaje en el resto del corpus; mayor que 1 indica sobrerrepresentación en inicial o primaria y menor que 1, subrepresentación. Advierte que es un análisis exploratorio, porque inicial o primaria representa solo el porcentaje indicado en \"cobertura_niveles_pct\".\n7. En \"Proyección y decisión\" compara \"mae\" con \"mae_ingenuo\", reporta \"R_mediana\" con \"R_ip90\" y la \"sensibilidad_D2_de_10\", y advierte que \"observado_ago_oct_2026_provisional\" es provisional, por lo que la diferencia con \"pronostico_ago_oct_2026\" no permite distinguir un rezago de indexación de una desaceleración del campo.\n8. Las recomendaciones deben ser coherentes con la regla 6 y con el público de la institución (maestros de inicial y primaria): no recomiendes priorizar temas subrepresentados en ese nivel sin advertirlo.\n9. Usa en las recomendaciones solo hallazgos del JSON; no menciones módulos, horas ni contenidos del seminario que el JSON no contenga.\n\nJSON:\n{\n \"corpus\": {\n  \"documentos\": 1422,\n  \"fuentes\": 527,\n  \"periodo\": \"2022-2026\",\n  \"crecimiento_anual_pct\": 340.2,\n  \"fecha_exportacion\": \"2026-11-13\"\n },\n \"cobertura_niveles_pct\": {\n  \"inicial_o_primaria\": 8.2,\n  \"educacion_superior\": 35.4,\n  \"umbral_D1\": 15.0,\n  \"D1\": \"descartada\"\n },\n \"temas\": [\n  {\n   \"tema\": \"ai literacy\",\n   \"cuadrante\": \"Básico\",\n   \"documentos\": 566,\n   \"pct_2024\": 40.4,\n   \"pct_2026\": 42.1,\n   \"cambio_pp_2024_2026\": 1.7\n  },\n  {\n   \"tema\": \"lesson planning\",\n   \"cuadrante\": \"Básico\",\n   \"documentos\": 243,\n   \"pct_2024\": 13.7,\n   \"pct_2026\": 18.4,\n   \"cambio_pp_2024_2026\": 4.7\n  },\n  {\n   \"tema\": \"chatbots\",\n   \"cuadrante\": \"Básico\",\n   \"documentos\": 83,\n   \"pct_2024\": 11.6,\n   \"pct_2026\": 3.9,\n   \"cambio_pp_2024_2026\": -7.8\n  },\n  {\n   \"tema\": \"digital literacy\",\n   \"cuadrante\": \"Básico\",\n   \"documentos\": 73,\n   \"pct_2024\": 6.8,\n   \"pct_2026\": 5.7,\n   \"cambio_pp_2024_2026\": -1.1\n  },\n  {\n   \"tema\": \"perceptions\",\n   \"cuadrante\": \"Básico\",\n   \"documentos\": 9,\n   \"pct_2024\": 1.4,\n   \"pct_2026\": 0.4,\n   \"cambio_pp_2024_2026\": -1.0\n  },\n  {\n   \"tema\": \"formative assessment\",\n   \"cuadrante\": \"Emergente o en declive\",\n   \"documentos\": 10,\n   \"pct_2024\": 0.0,\n   \"pct_2026\": 0.9,\n   \"cambio_pp_2024_2026\": 0.9\n  },\n  {\n   \"tema\": \"feedback\",\n   \"cuadrante\": \"Motor\",\n   \"documentos\": 43,\n   \"pct_2024\": 3.4,\n   \"pct_2026\": 2.8,\n   \"cambio_pp_2024_2026\": -0.6\n  },\n  {\n   \"tema\": \"foreign language education\",\n   \"cuadrante\": \"Nicho\",\n   \"documentos\": 18,\n   \"pct_2024\": 2.1,\n   \"pct_2026\": 1.2,\n   \"cambio_pp_2024_2026\": -0.9\n  },\n  {\n   \"tema\": \"mathematics teacher education\",\n   \"cuadrante\": \"Nicho\",\n   \"documentos\": 14,\n   \"pct_2024\": 0.0,\n   \"pct_2026\": 0.8,\n   \"cambio_pp_2024_2026\": 0.8\n  },\n  {\n   \"tema\": \"efl teachers\",\n   \"cuadrante\": \"Nicho\",\n   \"documentos\": 14,\n   \"pct_2024\": 0.0,\n   \"pct_2026\": 1.2,\n   \"cambio_pp_2024_2026\": 1.2\n  },\n  {\n   \"tema\": \"language education\",\n   \"cuadrante\": \"Nicho\",\n   \"documentos\": 7,\n   \"pct_2024\": 0.0,\n   \"pct_2026\": 0.5,\n   \"cambio_pp_2024_2026\": 0.5\n  },\n  {\n   \"tema\": \"self-determination theory\",\n   \"cuadrante\": \"Nicho\",\n   \"documentos\": 7,\n   \"pct_2024\": 0.0,\n   \"pct_2026\": 0.5,\n   \"cambio_pp_2024_2026\": 0.5\n  }\n ],\n \"temas_en_inicial_primaria_razon\": {\n  \"ai literacy\": 0.88,\n  \"digital literacy\": 5.18,\n  \"lesson planning\": 0.74,\n  \"chatbots\": 1.04,\n  \"feedback\": 1.48,\n  \"formative assessment\": 7.51\n },\n \"sentimiento\": {\n  \"metodo_ganador\": \"M3\",\n  \"kappa\": 0.103,\n  \"kappa_ic95\": [\n   -0.025,\n   0.247\n  ],\n  \"umbral_kappa\": 0.41,\n  \"usado_en_decision\": false,\n  \"pct_por_tono_1422\": {\n   \"Neutro\": 91.7,\n   \"Positivo\": 7.8,\n   \"Negativo\": 0.5\n  }\n },\n \"citas\": {\n  \"media\": 11.8,\n  \"indice_dispersion\": 146.3,\n  \"mejor_distribucion\": \"binomial negativa\",\n  \"aic_poisson\": 60682.8,\n  \"aic_binomial_negativa\": 8065.9\n },\n \"prediccion\": {\n  \"modelo\": \"Perceptrón multicapa\",\n  \"horizonte\": \"agosto de 2026 a enero de 2027\",\n  \"mae\": 15.73,\n  \"rmse\": 17.8,\n  \"mae_ingenuo\": 16.58,\n  \"crecimiento_mensual_glm_pct\": 9.1,\n  \"media_obs_feb_jul_2026\": 71.3,\n  \"R_mediana\": 1.36,\n  \"R_ip90\": [\n   1.1,\n   1.65\n  ],\n  \"decision_regla\": \"D2\",\n  \"sensibilidad_D2_de_10\": 7,\n  \"pronostico_ago_oct_2026\": 93.4,\n  \"observado_ago_oct_2026_provisional\": 58.3\n },\n \"decision_final\": \"D2: pilotar el seminario con una cohorte y documentar sus resultados\"\n}",
+ "respuesta": "**Crecimiento del campo**\nEl análisis del corpus comprende 1422 documentos distribuidos en 527 fuentes para el periodo 2022-2026, con una fecha de exportación del 13 de noviembre de 2026. El campo registra un crecimiento anual del 340,2 por ciento. En cuanto a la cobertura de niveles educativos, la educación superior representa el 35,4 por ciento y la inicial o primaria el 8,2 por ciento, situándose por debajo del umbral D1 del 15,0 por ciento, por lo que D1 queda descartada.\n\n**Estructura temática**\nEl único tema ubicado en el cuadrante \"Motor\" es el feedback. Para interpretar los temas en inicial o primaria, cada valor representa la razón entre el porcentaje de documentos de inicial o primaria que tratan el tema y el porcentaje en el resto del corpus; un valor mayor a 1 indica sobrerrepresentación y menor a 1, subrepresentación. Los resultados muestran a ai literacy con 0,88, digital literacy con 5,18, lesson planning con 0,74, chatbots con 1,04, feedback con 1,48 y formative assessment con 7,51. Se advierte que este es un análisis exploratorio, porque inicial o primaria representa solo el 8,2 por ciento indicado en la cobertura de niveles.\n\n**Tono de la literatura**\nEl método ganador para el análisis de sentimiento es el M3, el cual arroja un índice kappa de 0,103 con un intervalo de confianza del 95 por ciento de -0,025 a 0,247, encontrándose por debajo del umbral kappa de 0,41. Dado que el parámetro \"usado_en_decision\" es false, se concluye que el sentimiento NO es confiable y no debe usarse para recomendar. Respecto a la distribución porcentual por tono sobre los 1422 documentos, el 91,7 por ciento es neutro, el 7,8 por ciento positivo y el 0,5 por ciento negativo.\n\n**Proyección y decisión**\nLa predicción utiliza un modelo de perceptrón multicapa para el horizonte de agosto de 2026 a enero de 2027. El error absoluto medio (mae) es de 15,73, cifra menor al mae ingenuo de 16,58, mientras que el rmse se sitúa en 17,8 y el crecimiento mensual glm en 9,1 por ciento. El valor de R_mediana es 1,36 con un intervalo de predicción ip90 de [1,1, 1,65], y la sensibilidad D2 de 10 es 7. El pronóstico para agosto-octubre de 2026 es de 93,4 frente a un valor observado provisional de 58,3. Se advierte que este último es provisional, por lo que la diferencia con el pronóstico no permite distinguir un rezago de indexación de una desaceleración del campo. La decisión final adoptada es D2: pilotar el seminario con una cohorte y documentar sus resultados.\n\n**Recomendaciones para el seminario**\nAtendiendo a la decisión final D2 de pilotar el seminario con una cohorte y documentar sus resultados, la dirección debe considerar las limitaciones de cobertura en inicial o primaria, que alcanza solo el 8,2 por ciento del corpus. No se debe recomendar priorizar de forma masiva temas subrepresentados en ese nivel sin advertirlo previamente, tales como ai literacy con una razón de 0,88 o lesson planning con 0,74. En contraste, se sugiriere enfocar la atención en temas que muestran sobrerrepresentación en inicial o primaria, como formative assessment con una razón de 7,51, digital literacy con 5,18 y feedback con 1,48, este último clasificado además en el cuadrante \"Motor\". Finalmente, al no ser confiable el sentimiento, se omiten valoraciones de tono para la estructuración del piloto y se sugiere basar el pilotaje estrictamente en la documentación de los resultados empíricos obtenidos por la cohorte.",
+ "cifras": {
+  "corpus": {
+   "documentos": 1422,
+   "fuentes": 527,
+   "periodo": "2022-2026",
+   "crecimiento_anual_pct": 340.2,
+   "fecha_exportacion": "2026-11-13"
+  },
+  "cobertura_niveles_pct": {
+   "inicial_o_primaria": 8.2,
+   "educacion_superior": 35.4,
+   "umbral_D1": 15.0,
+   "D1": "descartada"
+  },
+  "temas": [
+   {
+    "tema": "ai literacy",
+    "cuadrante": "Básico",
+    "documentos": 566,
+    "pct_2024": 40.4,
+    "pct_2026": 42.1,
+    "cambio_pp_2024_2026": 1.7
+   },
+   {
+    "tema": "lesson planning",
+    "cuadrante": "Básico",
+    "documentos": 243,
+    "pct_2024": 13.7,
+    "pct_2026": 18.4,
+    "cambio_pp_2024_2026": 4.7
+   },
+   {
+    "tema": "chatbots",
+    "cuadrante": "Básico",
+    "documentos": 83,
+    "pct_2024": 11.6,
+    "pct_2026": 3.9,
+    "cambio_pp_2024_2026": -7.8
+   },
+   {
+    "tema": "digital literacy",
+    "cuadrante": "Básico",
+    "documentos": 73,
+    "pct_2024": 6.8,
+    "pct_2026": 5.7,
+    "cambio_pp_2024_2026": -1.1
+   },
+   {
+    "tema": "perceptions",
+    "cuadrante": "Básico",
+    "documentos": 9,
+    "pct_2024": 1.4,
+    "pct_2026": 0.4,
+    "cambio_pp_2024_2026": -1.0
+   },
+   {
+    "tema": "formative assessment",
+    "cuadrante": "Emergente o en declive",
+    "documentos": 10,
+    "pct_2024": 0.0,
+    "pct_2026": 0.9,
+    "cambio_pp_2024_2026": 0.9
+   },
+   {
+    "tema": "feedback",
+    "cuadrante": "Motor",
+    "documentos": 43,
+    "pct_2024": 3.4,
+    "pct_2026": 2.8,
+    "cambio_pp_2024_2026": -0.6
+   },
+   {
+    "tema": "foreign language education",
+    "cuadrante": "Nicho",
+    "documentos": 18,
+    "pct_2024": 2.1,
+    "pct_2026": 1.2,
+    "cambio_pp_2024_2026": -0.9
+   },
+   {
+    "tema": "mathematics teacher education",
+    "cuadrante": "Nicho",
+    "documentos": 14,
+    "pct_2024": 0.0,
+    "pct_2026": 0.8,
+    "cambio_pp_2024_2026": 0.8
+   },
+   {
+    "tema": "efl teachers",
+    "cuadrante": "Nicho",
+    "documentos": 14,
+    "pct_2024": 0.0,
+    "pct_2026": 1.2,
+    "cambio_pp_2024_2026": 1.2
+   },
+   {
+    "tema": "language education",
+    "cuadrante": "Nicho",
+    "documentos": 7,
+    "pct_2024": 0.0,
+    "pct_2026": 0.5,
+    "cambio_pp_2024_2026": 0.5
+   },
+   {
+    "tema": "self-determination theory",
+    "cuadrante": "Nicho",
+    "documentos": 7,
+    "pct_2024": 0.0,
+    "pct_2026": 0.5,
+    "cambio_pp_2024_2026": 0.5
+   }
+  ],
+  "temas_en_inicial_primaria_razon": {
+   "ai literacy": 0.88,
+   "digital literacy": 5.18,
+   "lesson planning": 0.74,
+   "chatbots": 1.04,
+   "feedback": 1.48,
+   "formative assessment": 7.51
+  },
+  "sentimiento": {
+   "metodo_ganador": "M3",
+   "kappa": 0.103,
+   "kappa_ic95": [
+    -0.025,
+    0.247
+   ],
+   "umbral_kappa": 0.41,
+   "usado_en_decision": false,
+   "pct_por_tono_1422": {
+    "Neutro": 91.7,
+    "Positivo": 7.8,
+    "Negativo": 0.5
+   }
+  },
+  "citas": {
+   "media": 11.8,
+   "indice_dispersion": 146.3,
+   "mejor_distribucion": "binomial negativa",
+   "aic_poisson": 60682.8,
+   "aic_binomial_negativa": 8065.9
+  },
+  "prediccion": {
+   "modelo": "Perceptrón multicapa",
+   "horizonte": "agosto de 2026 a enero de 2027",
+   "mae": 15.73,
+   "rmse": 17.8,
+   "mae_ingenuo": 16.58,
+   "crecimiento_mensual_glm_pct": 9.1,
+   "media_obs_feb_jul_2026": 71.3,
+   "R_mediana": 1.36,
+   "R_ip90": [
+    1.1,
+    1.65
+   ],
+   "decision_regla": "D2",
+   "sensibilidad_D2_de_10": 7,
+   "pronostico_ago_oct_2026": 93.4,
+   "observado_ago_oct_2026_provisional": 58.3
+  },
+  "decision_final": "D2: pilotar el seminario con una cohorte y documentar sus resultados"
+ },
+ "numeros_sin_respaldo": [],
+ "verificado": true
+}
