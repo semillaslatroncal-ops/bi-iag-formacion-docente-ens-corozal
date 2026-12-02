@@ -1,0 +1,4 @@
+método,kappa,IC95 inf,IC95 sup,F1 macro,exactitud,recall Negativo,recall Neutro,recall Positivo
+M1,0.054,-0.136,0.272,0.333,0.667,0.0,0.17,0.88
+M2,-0.074,-0.204,0.061,0.219,0.367,0.4,0.0,0.47
+M3,0.103,-0.025,0.247,0.303,0.433,0.0,0.83,0.37
