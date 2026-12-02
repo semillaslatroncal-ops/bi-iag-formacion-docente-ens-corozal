@@ -1,0 +1,63 @@
+"groups","words","name_full","n","centrality","density","rcentrality","rdensity","name","color","freq"
+1,"ai literacy 8.1
+ai in education 6.5
+higher education 6
+educational technology 3.1
+professional development 2.9
+tpack 2.8
+critical thinking 2.6
+technology acceptance model (tam) 2.3
+academic integrity 1.8
+mathematics education 1.6","ai literacy
+ai in education
+higher education",33,0.583943935724572,8.80277457209645,12,2,"ai literacy","#E41A1C80",784
+3,"digital literacy 8.3
+secondary education 4.8
+aied 4.4
+early childhood education 3.3
+equity 3.3
+teacher perceptions 3.3
+primary education 3","digital literacy
+secondary education
+aied",7,0.0718363915614555,11.3009709024202,8,6,"digital literacy","#4DAF4A80",83
+4,"lesson planning 4.3
+instructional design 3.6
+prompt engineering 3.3
+self-regulated learning 2.6
+self-efficacy 2.5
+reflective practice 2.5
+science education 2.5
+stem education 2.3
+personalized learning 2.2
+epistemic network analysis 1.6","lesson planning
+instructional design
+prompt engineering",21,0.185414105637368,10.7257636431446,10,4,"lesson planning","#984EA380",298
+5,"mathematics teacher education 14.1
+simulation-based learning 14.1","mathematics teacher education
+simulation-based learning",2,0,14.2857142857143,2.5,10,"mathematics teacher education","#FF7F0080",14
+6,"chatbots 12.9
+education 12.7
+technology 6.3
+teaching 5
+motivation 2.8","chatbots
+education
+technology",5,0.189122255120727,8.13612071172555,11,1,"chatbots","#A6562880",97
+10,"language education 15.4","language education",1,0,14.2857142857143,2.5,10,"language education","#FC8D6280",7
+12,"formative assessment 20.2","formative assessment",1,0.0285714285714286,10,6,3,"formative assessment","#E78AC380",10
+13,"feedback 12.7
+writing 6.7
+engagement 5.4
+efl 4.8
+language learning 4.7","feedback
+writing
+engagement",5,0.115580388700689,13.3273361976369,9,7,"feedback","#A6D85480",51
+15,"self-determination theory 13.2","self-determination theory",1,0,14.2857142857143,2.5,10,"self-determination theory","#B3B3B380",7
+16,"foreign language education 12.7
+english as a foreign language 12.7
+blended learning 12.6","foreign language education
+english as a foreign language
+blended learning",3,0,16.3265306122449,2.5,12,"foreign language education","#A6CEE380",21
+18,"efl teachers 16.2
+genai literacy 16.2","efl teachers
+genai literacy",2,0.0178571428571429,14.0625,5,8,"efl teachers","#B2DF8A80",16
+23,"perceptions 18.2","perceptions",1,0.0297619047619048,11.1111111111111,7,5,"perceptions","#FF7F0080",9

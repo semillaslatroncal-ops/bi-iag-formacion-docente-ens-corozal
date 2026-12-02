@@ -1,0 +1,133 @@
+$MainInformation
+ [1] "\n\nMAIN INFORMATION ABOUT DATA\n\n"                  "Timespan                              2022 : 2026 \n"
+ [3] "Sources (Journals, Books, etc)        527 \n"         "Documents                             1422 \n"       
+ [5] "Annual Growth Rate %                  340.2 \n"       "Document Average Age                  0.625 \n"      
+ [7] "Average citations per doc             11.8 \n"        "Average citations per year per doc    5.211 \n"      
+ [9] "References                            54747 \n"       "\nDOCUMENT TYPES                     \n"             
+[11] "article               1068 \n"                        "conference paper      294 \n"                        
+[13] "review                60 \n"                          "\nDOCUMENT CONTENTS\n"                               
+[15] "Keywords Plus (ID)                    2367 \n"        "Author's Keywords (DE)                3100 \n"       
+[17] "\nAUTHORS\n"                                          "Authors                               3636 \n"       
+[19] "Author Appearances                    4649 \n"        "Authors of single-authored docs       201 \n"        
+[21] "\nAUTHORS COLLABORATION\n"                            "Single-authored docs                  218 \n"        
+[23] "Documents per Author                  0.391 \n"       "Co-Authors per Doc                    3.27 \n"       
+[25] "International co-authorships %        21.1 \n"        "\n"                                                  
+
+$MainInformationDF
+                          Description   Results
+1         MAIN INFORMATION ABOUT DATA          
+2                            Timespan 2022:2026
+3      Sources (Journals, Books, etc)       527
+4                           Documents      1422
+5                Annual Growth Rate %     340.2
+6                Document Average Age     0.625
+7           Average citations per doc      11.8
+8  Average citations per year per doc     5.211
+9                          References     54747
+10                     DOCUMENT TYPES          
+11                            article      1068
+12                   conference paper       294
+13                             review        60
+14                  DOCUMENT CONTENTS          
+15                 Keywords Plus (ID)      2367
+16             Author's Keywords (DE)      3100
+17                            AUTHORS          
+18                            Authors      3636
+19                 Author Appearances      4649
+20    Authors of single-authored docs       201
+21              AUTHORS COLLABORATION          
+22               Single-authored docs       218
+23               Documents per Author     0.391
+24                 Co-Authors per Doc      3.27
+25     International co-authorships %      21.1
+26                                             
+
+$AnnualProduction
+  Year    Articles
+1    2022        2
+2    2023       33
+3    2024      146
+4    2025      490
+5    2026      751
+
+$AnnualGrowthRate
+[1] 340.2
+
+$MostProdAuthors
+   Authors        Articles Authors        Articles Fractionalized
+1        WANG Y         16   KOHNKE L                        6.75
+2        KOHNKE L       13   WANG Y                          4.43
+3        WANG Z         13   ZHANG Y                         4.20
+4        ZHANG H        12   WANG Z                          4.08
+5        ZHANG Y        12   MOORHOUSE BL                    3.83
+6        LI H           10   ZHANG H                         3.63
+7        LI Y           10   LI H                            3.34
+8        SUN J          10   CHIU TKF                        3.23
+9        YANG Y         10   BAI Y-Q                         3.00
+10       LI J            9   DU PLESSIS E                    3.00
+
+$MostCitedPapers
+                                  Paper                                    DOI  TC TCperYear   NTC
+1  CHIU TKF, 2024, INTERACT LEARN ENVIRON        10.1080/10494820.2023.2253861 777     259.0 20.24
+2  XIA Q, 2024, INT J EDUC TECHNOL HIGH EDUC     10.1186/s41239-024-00468-z    490     163.3 12.76
+3  MISHRA P, 2023, J DIGIT LEARN TEACH EDUC      10.1080/21532974.2023.2247480 453     113.2  6.26
+4  TAN X, 2025, COMPUT EDUC                      10.1016/j.caeai.2024.100355   438     219.0 29.95
+5  BARRETT A, 2023, INT J EDUC TECHNOL HIGH EDUC 10.1186/s41239-023-00427-0    414     103.5  5.72
+6  VAN DEN BERG G, 2023, EDUC SCI                10.3390/educsci13100998       381      95.2  5.26
+7  BELDA-MEDINA J, 2022, APPL SCI                10.3390/app12178427           317      63.4  1.99
+8  VARTIAINEN H, 2023, DIGIT CREAT               10.1080/14626268.2023.2174557 274      68.5  3.78
+9  DAHRI NA, 2024, HELIYON                       10.1016/j.heliyon.2024.e29317 256      85.3  6.67
+10 MOORHOUSE BL, 2024, SYSTEM-a                  10.1016/j.system.2024.103290  240      80.0  6.25
+
+$MostProdCountries
+     Country Articles   Freq SCP MCP MCP_Ratio
+1  CHINA          230 0.1928 190  40    0.1739
+2  USA            138 0.1157 114  24    0.1739
+3  TURKEY          80 0.0671  69  11    0.1375
+4  SPAIN           66 0.0553  51  15    0.2273
+5  HONG KONG       62 0.0520  34  28    0.4516
+6  INDONESIA       51 0.0427  38  13    0.2549
+7  GERMANY         49 0.0411  37  12    0.2449
+8  KOREA           43 0.0360  33  10    0.2326
+9  AUSTRALIA       27 0.0226  22   5    0.1852
+10 ITALY           26 0.0218  25   1    0.0385
+
+$TCperCountries
+           Country      Total Citations Average Article Citations
+1  HONG KONG                       3147                    50.758
+2  USA                             2544                    18.435
+3  CHINA                           2167                     9.422
+4  SPAIN                            721                    10.924
+5  TURKEY                           622                     7.775
+6  FINLAND                          604                    35.529
+7  GERMANY                          591                    12.061
+8  SOUTH AFRICA                     523                    32.688
+9  KOREA                            398                     9.256
+10 INDONESIA                        377                     7.392
+
+$MostRelSources
+                                       Sources        Articles
+1  EDUCATION SCIENCES                                       62
+2  FRONTIERS IN EDUCATION                                   41
+3  EDUCATION AND INFORMATION TECHNOLOGIES                   28
+4  DISCOVER EDUCATION                                       24
+5  COMMUNICATIONS IN COMPUTER AND INFORMATION SCIENCE       23
+6  INTERACTIVE LEARNING ENVIRONMENTS                        23
+7  TEACHING AND TEACHER EDUCATION                           22
+8  LECTURE NOTES IN COMPUTER SCIENCE                        21
+9  COMPUTERS AND EDUCATION: ARTIFICIAL INTELLIGENCE         19
+10 COGENT EDUCATION                                         17
+
+$MostRelKeywords
+            Author Keywords (DE)      Articles             Keywords-Plus (ID)     Articles
+1  ARTIFICIAL INTELLIGENCE                 285 TEACHING                                352
+2  GENERATIVE AI                           262 ARTIFICIAL INTELLIGENCE                 248
+3  CHATGPT                                 258 PERSONNEL TRAINING                      186
+4  TEACHER EDUCATION                       231 TEACHERS'                               167
+5  GENERATIVE ARTIFICIAL INTELLIGENCE      226 STUDENTS                                163
+6  PRE-SERVICE TEACHERS                    126 ENGINEERING EDUCATION                   131
+7  AI LITERACY                             107 GENERATIVE ARTIFICIAL INTELLIGENCE      122
+8  TEACHER PROFESSIONAL DEVELOPMENT         92 EDUCATION COMPUTING                     121
+9  TEACHER TRAINING                         84 PRESERVICE TEACHERS                      93
+10 HIGHER EDUCATION                         81 TEACHER EDUCATION                        90
+
