@@ -1,0 +1,17 @@
+módulo,horas actuales,horas propuestas,cambio
+"M01 Fundamentos, origen y línea de tiempo de la IA",4,4,0
+M02 Cómo funciona la IA,2,2,0
+M03 Taxonomía de herramientas IA,2,2,0
+M04 IA para investigación académica,2,2,0
+"M05 Configuración de ChatGPT, Claude y Gemini",4,0,-4
+M05+M12 Asistentes pedagógicos configurables (fusión),0,4,4
+M06 Ingeniería de prompts y técnica ROCE,6,6,0
+M07 Protocolo anti-alucinación,2,2,0
+M08 Protocolo de humanización de contenidos IA,2,2,0
+M09 Evaluaciones interactivas en HTML con IA,4,4,0
+M10 Enseñanza diferenciada con IA,2,2,0
+M11 Diseño de presentaciones con IA,2,2,0
+"M12 Claude Projects, GPTs personalizados y Gemas",4,0,-4
+M13 IA en el sistema educativo colombiano,4,4,0
+N1 Retroalimentación formativa con IA (nueva),0,2,2
+N2 Juicio ético y uso responsable de la IA (nueva),0,2,2

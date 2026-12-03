@@ -1,0 +1,7 @@
+código,estrategia,responde a,hallazgo que la soporta,acción,KPI
+E1,Integrar la retroalimentación formativa asistida por IA,H1,"feedback es tema motor; razones en inicial/primaria: formative assessment 7,51, feedback 1,48 (exploratorio)",Nueva sesión N1 (2 h) articulada con M09,"K1, K2"
+E2,Recontextualizar la alfabetización en IA hacia la primaria,H2,"ai literacy subrepresentado en inicial/primaria (0,88); digital literacy sobrerrepresentado (5,18)",Rediseño de ejemplos y actividades de M01–M03 sin horas nuevas,K3
+E3,Desplazar el foco de la herramienta a la competencia,H4,"chatbots cae de 11,6 % a 3,9 %",Fusión de M05 y M12 en 4 h orientadas a principios transferibles,K4
+E4,Dar horas propias al juicio ético,H3,D4 pesa 20 % y recibe 10 % de las horas,Nueva sesión N2 (2 h) con base en UNESCO,K5
+E5,Pilotar con una cohorte y evaluación pre/post,H5 y D2,"R = 1,36, IP90 [1,10; 1,65], D2 en 7 de 10 escenarios; sentimiento no válido (κ = 0,103)",Pretest y postest con la rúbrica D1–D6 y encuesta de percepción,"K6, K7"
+E6,Vigilancia trimestral de la literatura,Limitación de F7,"pronóstico ago–oct 2026 93,4 frente a observado provisional 58,3",Reexportar Scopus y ejecutar el notebook cada tres meses,K8

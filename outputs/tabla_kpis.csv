@@ -1,0 +1,9 @@
+KPI,nombre,estrategia,fórmula,unidad,línea base,meta,frecuencia,fuente,responsable
+K1,Horas de retroalimentación formativa con IA,E1,Σ horas de sesiones con ese objetivo,h,0,2,Por versión del syllabus,Syllabus,Diseñador del seminario (H. Contreras Royet)
+K2,Logro en retroalimentación,E1,Estudiantes con nivel Alto o Superior en la evidencia de retroalimentación ÷ evaluados × 100,%,Se fija en el piloto,A recalibrar en el piloto,Por cohorte,Rúbrica y portafolio,Docente facilitador
+K3,Contextualización en primaria,E2,Actividades de M01–M03 con situación de aula de primaria ÷ actividades de M01–M03 × 100,%,Por contar en el syllabus,A recalibrar en el piloto,Por versión del syllabus,Syllabus,Diseñador del seminario (H. Contreras Royet)
+K4,Dependencia de plataformas,E3,Horas de módulos centrados en configurar productos específicos ÷ 40 × 100,%,"20,0","10,0",Por versión del syllabus,Syllabus,Diseñador del seminario (H. Contreras Royet)
+K5,Alineación ética,E4,(Horas evaluadas en D4 ÷ 40 × 100) ÷ peso de D4,razón,"0,50","0,75",Por versión del syllabus,Syllabus y rúbrica,Diseñador del seminario (H. Contreras Royet)
+K6,Ganancia normalizada de Hake,E5,"g = (post − pre) ÷ (100 − pre), por dimensión D1–D6",razón 0–1,Pretest del piloto,"≥ 0,30 en al menos 4 de 6 dimensiones",Por cohorte,Instrumento pre/post,Docente facilitador y Coordinación Académica del Ciclo Complementario
+K7,Finalización del piloto,E5,Estudiantes con portafolio completo ÷ inscritos × 100,%,Sin dato previo,A recalibrar en el piloto,Por cohorte,Registro académico,Coordinación Académica del Ciclo Complementario
+K8,Cobertura de inicial y primaria en la literatura,E6,Documentos de inicial o primaria ÷ total del corpus × 100 (con R actualizado),%,"8,2",Disparador: ≥ 15 % → revisar D1,Trimestral (primera: febrero de 2027),Scopus y este notebook,Diseñador del seminario (H. Contreras Royet)
